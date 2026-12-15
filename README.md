@@ -39,7 +39,6 @@ configs:
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Snapshot](https://img.shields.io/badge/snapshot-2026--12--15-blue.svg)](https://gmv.dev/reports)
 [![Catalog Size](https://img.shields.io/badge/active_tools-489-10b981.svg)](https://gmv.dev/tools)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25220811.svg)](https://doi.org/10.5281/zenodo.25220811)
 
 An open, machine-readable **CC-BY 4.0** benchmark collection tracking **489 active e-commerce AI tools, Model Context Protocol (MCP) servers, Agent Skills (`SKILL.md`), and autonomous store agents**, curated and published by **[GMV (`gmv.dev`)](https://gmv.dev/reports)**.
 
@@ -118,8 +117,7 @@ If you use these datasets in research, journalism, newsletters, or market analys
   year         = 2026,
   month        = dec,
   version      = {1.0.0},
-  publisher    = {GMV / CERN Zenodo},
-  doi          = {10.5281/zenodo.25220811},
+  publisher    = {GMV},
   url          = {https://gmv.dev/reports},
   note         = {Snapshot archived at https://github.com/gmvdotdev/ecommerce-ai-open-data}
 }

@@ -43,10 +43,7 @@ jobs:
                   for idx, r in enumerate(rows[1:], 2):
                       assert len(r) == col_count, f"{rel_path}:{idx} column mismatch ({len(r)} != {col_count})"
 
-          # 2. Validate .zenodo.json & CITATION.cff presence
-          z = json.load(open(".zenodo.json", encoding="utf-8"))
-          assert z.get("license") == "cc-by-4.0"
-          assert z.get("upload_type") == "dataset"
+          # 2. Validate CITATION.cff, LICENSE & METHOD.md presence
           assert os.path.isfile("CITATION.cff")
           assert os.path.isfile("LICENSE")
           assert os.path.isfile("METHOD.md")

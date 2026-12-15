@@ -11,11 +11,6 @@ license: CC-BY-4.0
 license-url: "https://creativecommons.org/licenses/by/4.0/"
 url: "https://gmv.dev/reports"
 repository-code: "https://github.com/gmvdotdev/ecommerce-ai-open-data"
-doi: "10.5281/zenodo.25220811"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25220811"
-    description: "CERN Zenodo archival snapshot of v1.0.0 (https://zenodo.org/records/25220811)"
 abstract: >-
   An open CC-BY 4.0 collection of three structured JSON and CSV datasets published
   by GMV (https://gmv.dev/reports) tracking 489 active e-commerce AI
