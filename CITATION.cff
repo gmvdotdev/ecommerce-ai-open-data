@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "GMV E-Commerce AI Open Datasets: Pricing Index, MCP & Agent Skills Landscape, and Platform Ecosystem Comparison"
+message: "If you use these datasets in academic research, market benchmarks, journalism, or AI tooling, please cite them using the metadata below."
+type: dataset
+authors:
+  - name: "GMV"
+    website: "https://gmv.dev"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+url: "https://gmv.dev/reports"
+repository-code: "https://github.com/gmvdotdev/ecommerce-ai-open-data"
+abstract: >-
+  An open CC-BY 4.0 collection of three structured JSON and CSV datasets published
+  by GMV (https://gmv.dev/reports) tracking 489 active e-commerce AI
+  tools, MCP servers, Agent Skills, and autonomous store agents (snapshot 2026-12-15).
+  Includes (1) the E-Commerce AI Pricing Index (435 tools with
+  public pricing, $29/mo median monthly starting price,
+  57.7% free or freemium), (2) the E-Commerce MCP & Agent
+  Skills Landscape (53 MCP servers, 61 Agent Skills,
+  15 store agents), and (3) the Platform AI Ecosystem Comparison
+  across Shopify, WooCommerce, Amazon, BigCommerce, and TikTok Shop with verified
+  integration, pricing, agent-readiness, and cross-platform overlap matrices.
+keywords:
+  - ecommerce
+  - artificial-intelligence
+  - model-context-protocol
+  - mcp-servers
+  - agent-skills
+  - shopify
+  - woocommerce
+  - saas-pricing
+  - benchmark-dataset
+  - open-data
+  - gmv

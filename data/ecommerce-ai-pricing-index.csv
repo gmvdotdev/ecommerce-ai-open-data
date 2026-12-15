@@ -1,0 +1,29 @@
+record_type,key,name,url,count,share_pct,median_monthly_usd,min_monthly_usd,avg_trial_days,representative_tool,representative_tool_url,notes,generated_at
+summary,catalog,All Active Tools,https://gmv.dev/tools,489,57.668711656441715,29,,13.353535353535353,,,withPublicPricing=435; freeOrFreemiumCount=282; monthlyPriceCount=293; trialCount=198; license=CC-BY-4.0,2026-12-15T03:41:33.510Z
+pricing_model,free,Free,,109,22.290388548057262,,,,,,,2026-12-15T03:41:33.510Z
+pricing_model,freemium,Freemium,,169,34.56032719836401,,,,,,,2026-12-15T03:41:33.510Z
+pricing_model,subscription,Subscription,,141,28.834355828220858,,,,,,,2026-12-15T03:41:33.510Z
+pricing_model,usage,Usage-based,,16,3.2719836400818,,,,,,,2026-12-15T03:41:33.510Z
+pricing_model,one_time,One-time purchase,,3,0.6134969325153374,,,,,,,2026-12-15T03:41:33.510Z
+pricing_model,contact_or_unspecified,Contact sales or unspecified,,51,10.429447852760736,,,,,,,2026-12-15T03:41:33.510Z
+task_benchmark,generate-product-scene-images,Product scene images,https://gmv.dev/tasks/generate-product-scene-images,57,77.19298245614034,24,5,,AI Creator Reaction Hook Video,https://gmv.dev/tools/ai-creator-reaction-hook-video,,2026-12-15T03:41:33.510Z
+task_benchmark,write-product-descriptions,AI listing & SEO copy,https://gmv.dev/tasks/write-product-descriptions,52,71.15384615384616,19.99,1,,GMV E-Commerce Toolkit MCP,https://gmv.dev/tools/gmv-ecommerce-toolkit-mcp,,2026-12-15T03:41:33.510Z
+task_benchmark,inventory-forecasting,AI inventory & ops,https://gmv.dev/tasks/inventory-forecasting,47,53.191489361702125,48,3.99,,Amazon SP-API MCP,https://gmv.dev/tools/amazon-sp-api-mcp,,2026-12-15T03:41:33.510Z
+task_benchmark,automate-support-replies,AI support agents,https://gmv.dev/tasks/automate-support-replies,44,47.72727272727273,30,10,,Gorgias MCP,https://gmv.dev/tools/gorgias-mcp,,2026-12-15T03:41:33.510Z
+task_benchmark,upsell-cross-sell,Upsell & cross-sell,https://gmv.dev/tasks/upsell-cross-sell,44,47.72727272727273,29.99,4.99,,Rebuy AI,https://gmv.dev/tools/rebuy-ai,,2026-12-15T03:41:33.510Z
+task_benchmark,profit-tracking,Profit tracking,https://gmv.dev/tasks/profit-tracking,38,68.42105263157895,29.45,15,,GMV E-Commerce Profit & Growth MCP,https://gmv.dev/tools/gmv-ecommerce-profit-mcp,,2026-12-15T03:41:33.510Z
+task_benchmark,email-marketing-automation,Email automation,https://gmv.dev/tasks/email-marketing-automation,34,55.88235294117647,20,3,,Klaviyo MCP,https://gmv.dev/tools/klaviyo-mcp,,2026-12-15T03:41:33.510Z
+task_benchmark,find-winning-products,Product research,https://gmv.dev/tasks/find-winning-products,24,58.333333333333336,42.95,19,,GMV Directory MCP,https://gmv.dev/tools/gmv-directory-mcp,,2026-12-15T03:41:33.510Z
+task_benchmark,build-landing-pages,Landing pages,https://gmv.dev/tasks/build-landing-pages,23,78.26086956521739,29,9,,Shopify Dev MCP,https://gmv.dev/tools/shopify-dev-mcp,,2026-12-15T03:41:33.510Z
+task_benchmark,marketing-attribution,Ad attribution,https://gmv.dev/tasks/marketing-attribution,23,69.56521739130434,47,14,,"Meta, Google & TikTok Ads ROAS Audit",https://gmv.dev/tools/meta-google-ads-roas-audit,,2026-12-15T03:41:33.510Z
+task_benchmark,show-product-reviews,Product reviews,https://gmv.dev/tasks/show-product-reviews,18,72.22222222222221,15,4.99,,Fake Podcast Hook Video,https://gmv.dev/tools/fake-podcast-hook-video,,2026-12-15T03:41:33.510Z
+task_benchmark,get-recommended-by-ai-assistants,AI assistant visibility,https://gmv.dev/tasks/get-recommended-by-ai-assistants,17,58.82352941176471,29,9,,Perplexity Merchant MCP,https://gmv.dev/tools/perplexity-merchant-mcp,,2026-12-15T03:41:33.510Z
+task_benchmark,improve-site-search,Site search & filtering,https://gmv.dev/tasks/improve-site-search,17,35.294117647058826,61,9.99,,Google Merchant Center MCP,https://gmv.dev/tools/google-merchant-mcp,,2026-12-15T03:41:33.510Z
+task_benchmark,amazon-ppc-management,Amazon PPC management,https://gmv.dev/tasks/amazon-ppc-management,16,56.25,39,32.5,,Channable,https://gmv.dev/tools/channable,,2026-12-15T03:41:33.510Z
+task_benchmark,creator-affiliate-marketing,Creator & affiliate,https://gmv.dev/tasks/creator-affiliate-marketing,15,40,52.5,6,,TikTok Shop MCP,https://gmv.dev/tools/tiktok-shop-mcp,,2026-12-15T03:41:33.510Z
+free_starter_highlight,gmv-ecommerce-profit-mcp,GMV E-Commerce Profit & Growth MCP,https://gmv.dev/tools/gmv-ecommerce-profit-mcp,,,,,,Profit tracking,https://gmv.dev/tasks/profit-tracking,Free · Offline MIT MCP,2026-12-15T03:41:33.510Z
+free_starter_highlight,ai-creator-reaction-hook-video,AI Creator Reaction Hook Video,https://gmv.dev/tools/ai-creator-reaction-hook-video,,,,,,Product scene images,https://gmv.dev/tasks/generate-product-scene-images,Free · Open Skill,2026-12-15T03:41:33.510Z
+free_starter_highlight,photoroom,Photoroom,https://gmv.dev/tools/photoroom,,,,,,Product scene images,https://gmv.dev/tasks/generate-product-scene-images,Free plan · from $12/mo,2026-12-15T03:41:33.510Z
+free_starter_highlight,triple-whale-moby,Triple Whale Moby,https://gmv.dev/tools/triple-whale-moby,,,,,,Profit tracking,https://gmv.dev/tasks/profit-tracking,Free tier · from $149/mo,2026-12-15T03:41:33.510Z
+free_starter_highlight,klaviyo-ai,Klaviyo AI,https://gmv.dev/tools/klaviyo-ai,,,,,,Email automation,https://gmv.dev/tasks/email-marketing-automation,Free plan · from $20/mo,2026-12-15T03:41:33.510Z
+free_starter_highlight,everbee,EverBee,https://gmv.dev/tools/everbee,,,,,,Marketplace keywords,https://gmv.dev/tasks/marketplace-keyword-research,Free tier · from $29.99/mo,2026-12-15T03:41:33.510Z

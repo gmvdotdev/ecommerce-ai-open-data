@@ -1,0 +1,31 @@
+record_type,key,name,url,count,share_pct,mcp_count,skill_count,agent_count,total_tools,representative_tools,generated_at
+summary,catalog,All Active Tools,https://gmv.dev/tools,129,26.380368098159508,53,61,15,489,official=59; community=55; platformsCovered=6; license=CC-BY-4.0,2026-12-15T03:41:36.209Z
+form_breakdown,app,App,,286,58.48670756646217,,,,,,2026-12-15T03:41:36.209Z
+form_breakdown,web,Web tool,,72,14.723926380368098,,,,,,2026-12-15T03:41:36.209Z
+form_breakdown,agent,Agent,,15,3.067484662576687,,,,,,2026-12-15T03:41:36.209Z
+form_breakdown,mcp,MCP server,,53,10.838445807770961,,,,,,2026-12-15T03:41:36.209Z
+form_breakdown,skill,Agent Skill,,61,12.474437627811861,,,,,,2026-12-15T03:41:36.209Z
+form_breakdown,api,API,,1,0.2044989775051125,,,,,,2026-12-15T03:41:36.209Z
+form_breakdown,extension,Extension,,1,0.2044989775051125,,,,,,2026-12-15T03:41:36.209Z
+platform_matrix,shopify,Shopify,https://gmv.dev/platforms/shopify,,,33,38,13,371,,2026-12-15T03:41:36.209Z
+platform_matrix,woocommerce,WooCommerce,https://gmv.dev/platforms/woocommerce,,,24,34,10,173,,2026-12-15T03:41:36.209Z
+platform_matrix,amazon,Amazon,https://gmv.dev/platforms/amazon,,,16,38,3,96,,2026-12-15T03:41:36.209Z
+platform_matrix,etsy,Etsy,https://gmv.dev/platforms/etsy,,,13,32,2,63,,2026-12-15T03:41:36.209Z
+platform_matrix,tiktok-shop,TikTok Shop,https://gmv.dev/platforms/tiktok-shop,,,10,31,0,57,,2026-12-15T03:41:36.209Z
+platform_matrix,stripe,Stripe,https://gmv.dev/platforms/stripe,,,1,0,0,1,,2026-12-15T03:41:36.209Z
+top_automated_task,generate-product-scene-images,Product scene images,https://gmv.dev/tasks/generate-product-scene-images,28,,,,,,AI Creator Reaction Hook Video (https://gmv.dev/tools/ai-creator-reaction-hook-video),2026-12-15T03:41:36.209Z
+top_automated_task,profit-tracking,Profit tracking,https://gmv.dev/tasks/profit-tracking,23,,,,,,GMV E-Commerce Profit & Growth MCP (https://gmv.dev/tools/gmv-ecommerce-profit-mcp); Sales & Profit Health Audit (https://gmv.dev/tools/sales-profit-health-audit),2026-12-15T03:41:36.209Z
+top_automated_task,write-product-descriptions,AI listing & SEO copy,https://gmv.dev/tasks/write-product-descriptions,19,,,,,,GMV E-Commerce Toolkit MCP (https://gmv.dev/tools/gmv-ecommerce-toolkit-mcp); Amazon A+ Comparison Kit (https://gmv.dev/tools/amazon-aplus-comparison-kit),2026-12-15T03:41:36.209Z
+top_automated_task,inventory-forecasting,AI inventory & ops,https://gmv.dev/tasks/inventory-forecasting,14,,,,,,Amazon SP-API MCP (https://gmv.dev/tools/amazon-sp-api-mcp); Inventory ABC & Reorder Planner (https://gmv.dev/tools/inventory-abc-reorder-planner),2026-12-15T03:41:36.209Z
+top_automated_task,amazon-ppc-management,Amazon PPC management,https://gmv.dev/tasks/amazon-ppc-management,13,,,,,,seller-ai (https://gmv.dev/tools/seller-ai); skills (https://gmv.dev/tools/skills),2026-12-15T03:41:36.209Z
+top_automated_task,marketing-attribution,Ad attribution,https://gmv.dev/tasks/marketing-attribution,13,,,,,,"GA4 E-Commerce MCP (https://gmv.dev/tools/google-analytics-ecom-mcp); Meta, Google & TikTok Ads ROAS Audit (https://gmv.dev/tools/meta-google-ads-roas-audit)",2026-12-15T03:41:36.209Z
+top_automated_task,automate-support-replies,AI support agents,https://gmv.dev/tasks/automate-support-replies,12,,,,,,Gorgias MCP (https://gmv.dev/tools/gorgias-mcp); WISMO & Returns Support Playbook (https://gmv.dev/tools/wismo-returns-support-playbook),2026-12-15T03:41:36.209Z
+top_automated_task,build-landing-pages,Landing pages,https://gmv.dev/tasks/build-landing-pages,12,,,,,,Shopify Dev MCP (https://gmv.dev/tools/shopify-dev-mcp); Checkout Trust & Urgency Kit (https://gmv.dev/tools/checkout-trust-urgency-kit),2026-12-15T03:41:36.209Z
+top_automated_task,find-winning-products,Product research,https://gmv.dev/tasks/find-winning-products,11,,,,,,GMV Directory MCP (https://gmv.dev/tools/gmv-directory-mcp); Nexscope E-Commerce Skills (https://gmv.dev/tools/nexscope-ecommerce-skills),2026-12-15T03:41:36.209Z
+top_automated_task,get-recommended-by-ai-assistants,AI assistant visibility,https://gmv.dev/tasks/get-recommended-by-ai-assistants,8,,,,,,Perplexity Merchant MCP (https://gmv.dev/tools/perplexity-merchant-mcp); Marketing & SEO Agent Skills (https://gmv.dev/tools/kostja-marketing-skills),2026-12-15T03:41:36.209Z
+top_automated_task,show-product-reviews,Product reviews,https://gmv.dev/tasks/show-product-reviews,8,,,,,,Fake Podcast Hook Video (https://gmv.dev/tools/fake-podcast-hook-video),2026-12-15T03:41:36.209Z
+top_automated_task,fraud-and-chargebacks,Fraud & chargebacks,https://gmv.dev/tasks/fraud-and-chargebacks,6,,,,,,Adyen MCP Server (https://gmv.dev/tools/adyen-mcp); Chargeback & Fraud Evidence Kit (https://gmv.dev/tools/chargeback-fraud-evidence-kit),2026-12-15T03:41:36.209Z
+license_breakdown,MIT,MIT,,92,80.7017543859649,,,,,,2026-12-15T03:41:36.209Z
+license_breakdown,Apache-2.0,Apache-2.0,,7,6.140350877192982,,,,,,2026-12-15T03:41:36.209Z
+license_breakdown,other,Other licenses,,5,4.385964912280701,,,,,,2026-12-15T03:41:36.209Z
+license_breakdown,unspecified,Unspecified,,10,8.771929824561402,,,,,,2026-12-15T03:41:36.209Z

@@ -1,0 +1,1984 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "2026 E-Commerce Platform AI Ecosystem Comparison",
+  "description": "Live comparison of e-commerce platform AI ecosystems: active tool counts, cross-platform overlap, free tiers, monthly USD prices, and agent readiness.",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "GMV Research (https://gmv.dev/reports/ecommerce-platform-ai-ecosystem-comparison)",
+  "sourceUrl": "https://gmv.dev/reports/ecommerce-platform-ai-ecosystem-comparison",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-15",
+  "lastVerifiedAt": "2026-12-15",
+  "generatedAt": "2026-12-15T03:41:37.758Z",
+  "formKeys": [
+    {
+      "key": "app",
+      "label": "App"
+    },
+    {
+      "key": "web",
+      "label": "Web tool"
+    },
+    {
+      "key": "skill",
+      "label": "Agent Skill"
+    },
+    {
+      "key": "mcp",
+      "label": "MCP server"
+    },
+    {
+      "key": "agent",
+      "label": "Agent"
+    },
+    {
+      "key": "extension",
+      "label": "Extension"
+    },
+    {
+      "key": "api",
+      "label": "API"
+    }
+  ],
+  "summary": {
+    "totalActiveTools": 489,
+    "verifiedActiveTools": 354,
+    "testedActiveTools": 51,
+    "checkedActiveTools": 303,
+    "listedActiveTools": 135,
+    "explicitlyMappedTools": 453,
+    "singlePlatformTools": 312,
+    "multiPlatformTools": 141,
+    "multiPlatformShareOfCatalogPct": 28.834355828220858,
+    "multiPlatformShareOfMappedPct": 31.125827814569533,
+    "unlinkedTools": 36,
+    "platformAgnosticTools": 109,
+    "platformAgnosticOnlyTools": 36,
+    "avgPlatformsPerMappedTool": 1.6777041942604856,
+    "activePlatformCount": 5,
+    "publishedTaskCount": 47,
+    "catalogFreeOrFreemiumCount": 282,
+    "catalogFreeOrFreemiumPct": 57.668711656441715,
+    "catalogPricedSampleSize": 293,
+    "catalogMedianMonthlyUsd": 29,
+    "catalogMeanMonthlyUsd": 74.50689419795235,
+    "catalogMcpCapableCount": 59,
+    "catalogMcpServerCount": 53,
+    "catalogSkillCount": 61,
+    "catalogAgentFormCount": 15,
+    "catalogAgentReadyCount": 169,
+    "catalogApiCount": 103,
+    "largestPlatform": {
+      "slug": "shopify",
+      "name": "Shopify",
+      "toolCount": 371,
+      "catalogSharePct": 75.86912065439672
+    },
+    "highestFreeSharePlatform": {
+      "slug": "etsy",
+      "name": "Etsy",
+      "freeOrFreemiumCount": 53,
+      "freeOrFreemiumPct": 84.12698412698413,
+      "toolCount": 63
+    },
+    "highestAgentReadyPlatform": {
+      "slug": "tiktok-shop",
+      "name": "TikTok Shop",
+      "mcpOrSkillCount": 42,
+      "mcpOrSkillPct": 73.68421052631578,
+      "agentReadyCount": 46,
+      "agentReadyPct": 80.7017543859649,
+      "toolCount": 57
+    },
+    "strongestOverlapPair": {
+      "platformA": "shopify",
+      "platformAName": "Shopify",
+      "platformB": "woocommerce",
+      "platformBName": "WooCommerce",
+      "sharedTools": 128,
+      "jaccardPct": 30.76923076923077
+    }
+  },
+  "platforms": [
+    {
+      "slug": "shopify",
+      "name": "Shopify",
+      "url": "https://gmv.dev/platforms/shopify",
+      "toolCount": 371,
+      "catalogSharePct": 75.86912065439672,
+      "mappedSharePct": 81.89845474613686,
+      "exclusiveCount": 233,
+      "exclusiveSharePct": 62.8032345013477,
+      "multiPlatformCount": 138,
+      "multiPlatformSharePct": 37.19676549865229,
+      "verifiedLinkCount": 370,
+      "claimOnlyLinkCount": 1,
+      "verifiedToolCount": 296,
+      "avgOtherPlatforms": 0.816711590296496,
+      "aiNativeCount": 84,
+      "aiNativeSharePct": 22.641509433962266,
+      "formCounts": {
+        "app": 243,
+        "web": 43,
+        "skill": 38,
+        "mcp": 33,
+        "agent": 13,
+        "extension": 1,
+        "api": 0,
+        "workflow": 0,
+        "other": 0
+      },
+      "formBreakdown": [
+        {
+          "key": "app",
+          "label": "App",
+          "count": 243,
+          "pct": 65.49865229110512
+        },
+        {
+          "key": "web",
+          "label": "Web tool",
+          "count": 43,
+          "pct": 11.590296495956872
+        },
+        {
+          "key": "skill",
+          "label": "Agent Skill",
+          "count": 38,
+          "pct": 10.242587601078167
+        },
+        {
+          "key": "mcp",
+          "label": "MCP server",
+          "count": 33,
+          "pct": 8.89487870619946
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "count": 13,
+          "pct": 3.5040431266846364
+        },
+        {
+          "key": "extension",
+          "label": "Extension",
+          "count": 1,
+          "pct": 0.2695417789757413
+        },
+        {
+          "key": "api",
+          "label": "API",
+          "count": 0,
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "slug": "woocommerce",
+      "name": "WooCommerce",
+      "url": "https://gmv.dev/platforms/woocommerce",
+      "toolCount": 173,
+      "catalogSharePct": 35.37832310838446,
+      "mappedSharePct": 38.18984547461369,
+      "exclusiveCount": 45,
+      "exclusiveSharePct": 26.011560693641616,
+      "multiPlatformCount": 128,
+      "multiPlatformSharePct": 73.98843930635837,
+      "verifiedLinkCount": 172,
+      "claimOnlyLinkCount": 1,
+      "verifiedToolCount": 129,
+      "avgOtherPlatforms": 1.670520231213873,
+      "aiNativeCount": 68,
+      "aiNativeSharePct": 39.30635838150289,
+      "formCounts": {
+        "app": 84,
+        "web": 21,
+        "skill": 34,
+        "mcp": 24,
+        "agent": 10,
+        "extension": 0,
+        "api": 0,
+        "workflow": 0,
+        "other": 0
+      },
+      "formBreakdown": [
+        {
+          "key": "app",
+          "label": "App",
+          "count": 84,
+          "pct": 48.554913294797686
+        },
+        {
+          "key": "web",
+          "label": "Web tool",
+          "count": 21,
+          "pct": 12.138728323699421
+        },
+        {
+          "key": "skill",
+          "label": "Agent Skill",
+          "count": 34,
+          "pct": 19.653179190751445
+        },
+        {
+          "key": "mcp",
+          "label": "MCP server",
+          "count": 24,
+          "pct": 13.872832369942195
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "count": 10,
+          "pct": 5.780346820809249
+        },
+        {
+          "key": "extension",
+          "label": "Extension",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "api",
+          "label": "API",
+          "count": 0,
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "slug": "amazon",
+      "name": "Amazon",
+      "url": "https://gmv.dev/platforms/amazon",
+      "toolCount": 96,
+      "catalogSharePct": 19.631901840490798,
+      "mappedSharePct": 21.192052980132452,
+      "exclusiveCount": 20,
+      "exclusiveSharePct": 20.833333333333336,
+      "multiPlatformCount": 76,
+      "multiPlatformSharePct": 79.16666666666666,
+      "verifiedLinkCount": 96,
+      "claimOnlyLinkCount": 0,
+      "verifiedToolCount": 85,
+      "avgOtherPlatforms": 2.3958333333333335,
+      "aiNativeCount": 57,
+      "aiNativeSharePct": 59.375,
+      "formCounts": {
+        "app": 15,
+        "web": 24,
+        "skill": 38,
+        "mcp": 16,
+        "agent": 3,
+        "extension": 0,
+        "api": 0,
+        "workflow": 0,
+        "other": 0
+      },
+      "formBreakdown": [
+        {
+          "key": "app",
+          "label": "App",
+          "count": 15,
+          "pct": 15.625
+        },
+        {
+          "key": "web",
+          "label": "Web tool",
+          "count": 24,
+          "pct": 25
+        },
+        {
+          "key": "skill",
+          "label": "Agent Skill",
+          "count": 38,
+          "pct": 39.58333333333333
+        },
+        {
+          "key": "mcp",
+          "label": "MCP server",
+          "count": 16,
+          "pct": 16.666666666666664
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "count": 3,
+          "pct": 3.125
+        },
+        {
+          "key": "extension",
+          "label": "Extension",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "api",
+          "label": "API",
+          "count": 0,
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "slug": "etsy",
+      "name": "Etsy",
+      "url": "https://gmv.dev/platforms/etsy",
+      "toolCount": 63,
+      "catalogSharePct": 12.883435582822086,
+      "mappedSharePct": 13.90728476821192,
+      "exclusiveCount": 8,
+      "exclusiveSharePct": 12.698412698412698,
+      "multiPlatformCount": 55,
+      "multiPlatformSharePct": 87.3015873015873,
+      "verifiedLinkCount": 63,
+      "claimOnlyLinkCount": 0,
+      "verifiedToolCount": 57,
+      "avgOtherPlatforms": 3.015873015873016,
+      "aiNativeCount": 47,
+      "aiNativeSharePct": 74.60317460317461,
+      "formCounts": {
+        "app": 8,
+        "web": 7,
+        "skill": 32,
+        "mcp": 13,
+        "agent": 2,
+        "extension": 1,
+        "api": 0,
+        "workflow": 0,
+        "other": 0
+      },
+      "formBreakdown": [
+        {
+          "key": "app",
+          "label": "App",
+          "count": 8,
+          "pct": 12.698412698412698
+        },
+        {
+          "key": "web",
+          "label": "Web tool",
+          "count": 7,
+          "pct": 11.11111111111111
+        },
+        {
+          "key": "skill",
+          "label": "Agent Skill",
+          "count": 32,
+          "pct": 50.79365079365079
+        },
+        {
+          "key": "mcp",
+          "label": "MCP server",
+          "count": 13,
+          "pct": 20.634920634920633
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "count": 2,
+          "pct": 3.1746031746031744
+        },
+        {
+          "key": "extension",
+          "label": "Extension",
+          "count": 1,
+          "pct": 1.5873015873015872
+        },
+        {
+          "key": "api",
+          "label": "API",
+          "count": 0,
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "slug": "tiktok-shop",
+      "name": "TikTok Shop",
+      "url": "https://gmv.dev/platforms/tiktok-shop",
+      "toolCount": 57,
+      "catalogSharePct": 11.65644171779141,
+      "mappedSharePct": 12.582781456953644,
+      "exclusiveCount": 6,
+      "exclusiveSharePct": 10.526315789473683,
+      "multiPlatformCount": 51,
+      "multiPlatformSharePct": 89.47368421052632,
+      "verifiedLinkCount": 57,
+      "claimOnlyLinkCount": 0,
+      "verifiedToolCount": 53,
+      "avgOtherPlatforms": 3.1578947368421053,
+      "aiNativeCount": 41,
+      "aiNativeSharePct": 71.9298245614035,
+      "formCounts": {
+        "app": 5,
+        "web": 11,
+        "skill": 31,
+        "mcp": 10,
+        "agent": 0,
+        "extension": 0,
+        "api": 0,
+        "workflow": 0,
+        "other": 0
+      },
+      "formBreakdown": [
+        {
+          "key": "app",
+          "label": "App",
+          "count": 5,
+          "pct": 8.771929824561402
+        },
+        {
+          "key": "web",
+          "label": "Web tool",
+          "count": 11,
+          "pct": 19.298245614035086
+        },
+        {
+          "key": "skill",
+          "label": "Agent Skill",
+          "count": 31,
+          "pct": 54.385964912280706
+        },
+        {
+          "key": "mcp",
+          "label": "MCP server",
+          "count": 10,
+          "pct": 17.543859649122805
+        },
+        {
+          "key": "agent",
+          "label": "Agent",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "extension",
+          "label": "Extension",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "api",
+          "label": "API",
+          "count": 0,
+          "pct": 0
+        }
+      ]
+    }
+  ],
+  "overlapMatrix": {
+    "platformSlugs": [
+      "shopify",
+      "woocommerce",
+      "amazon",
+      "etsy",
+      "tiktok-shop"
+    ],
+    "platformNames": [
+      "Shopify",
+      "WooCommerce",
+      "Amazon",
+      "Etsy",
+      "TikTok Shop"
+    ],
+    "rows": [
+      {
+        "slug": "shopify",
+        "name": "Shopify",
+        "toolCount": 371,
+        "cells": [
+          {
+            "targetSlug": "shopify",
+            "targetName": "Shopify",
+            "sharedTools": 371,
+            "shareOfRowPct": 100,
+            "jaccardPct": 100,
+            "isDiagonal": true
+          },
+          {
+            "targetSlug": "woocommerce",
+            "targetName": "WooCommerce",
+            "sharedTools": 128,
+            "shareOfRowPct": 34.50134770889488,
+            "jaccardPct": 30.76923076923077,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "amazon",
+            "targetName": "Amazon",
+            "sharedTools": 73,
+            "shareOfRowPct": 19.67654986522911,
+            "jaccardPct": 18.527918781725887,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "etsy",
+            "targetName": "Etsy",
+            "sharedTools": 54,
+            "shareOfRowPct": 14.555256064690028,
+            "jaccardPct": 14.210526315789473,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "tiktok-shop",
+            "targetName": "TikTok Shop",
+            "sharedTools": 48,
+            "shareOfRowPct": 12.93800539083558,
+            "jaccardPct": 12.631578947368421,
+            "isDiagonal": false
+          }
+        ]
+      },
+      {
+        "slug": "woocommerce",
+        "name": "WooCommerce",
+        "toolCount": 173,
+        "cells": [
+          {
+            "targetSlug": "shopify",
+            "targetName": "Shopify",
+            "sharedTools": 128,
+            "shareOfRowPct": 73.98843930635837,
+            "jaccardPct": 30.76923076923077,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "woocommerce",
+            "targetName": "WooCommerce",
+            "sharedTools": 173,
+            "shareOfRowPct": 100,
+            "jaccardPct": 100,
+            "isDiagonal": true
+          },
+          {
+            "targetSlug": "amazon",
+            "targetName": "Amazon",
+            "sharedTools": 65,
+            "shareOfRowPct": 37.57225433526011,
+            "jaccardPct": 31.862745098039213,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "etsy",
+            "targetName": "Etsy",
+            "sharedTools": 51,
+            "shareOfRowPct": 29.47976878612717,
+            "jaccardPct": 27.56756756756757,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "tiktok-shop",
+            "targetName": "TikTok Shop",
+            "sharedTools": 45,
+            "shareOfRowPct": 26.011560693641616,
+            "jaccardPct": 24.324324324324326,
+            "isDiagonal": false
+          }
+        ]
+      },
+      {
+        "slug": "amazon",
+        "name": "Amazon",
+        "toolCount": 96,
+        "cells": [
+          {
+            "targetSlug": "shopify",
+            "targetName": "Shopify",
+            "sharedTools": 73,
+            "shareOfRowPct": 76.04166666666666,
+            "jaccardPct": 18.527918781725887,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "woocommerce",
+            "targetName": "WooCommerce",
+            "sharedTools": 65,
+            "shareOfRowPct": 67.70833333333334,
+            "jaccardPct": 31.862745098039213,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "amazon",
+            "targetName": "Amazon",
+            "sharedTools": 96,
+            "shareOfRowPct": 100,
+            "jaccardPct": 100,
+            "isDiagonal": true
+          },
+          {
+            "targetSlug": "etsy",
+            "targetName": "Etsy",
+            "sharedTools": 45,
+            "shareOfRowPct": 46.875,
+            "jaccardPct": 39.473684210526315,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "tiktok-shop",
+            "targetName": "TikTok Shop",
+            "sharedTools": 47,
+            "shareOfRowPct": 48.95833333333333,
+            "jaccardPct": 44.339622641509436,
+            "isDiagonal": false
+          }
+        ]
+      },
+      {
+        "slug": "etsy",
+        "name": "Etsy",
+        "toolCount": 63,
+        "cells": [
+          {
+            "targetSlug": "shopify",
+            "targetName": "Shopify",
+            "sharedTools": 54,
+            "shareOfRowPct": 85.71428571428571,
+            "jaccardPct": 14.210526315789473,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "woocommerce",
+            "targetName": "WooCommerce",
+            "sharedTools": 51,
+            "shareOfRowPct": 80.95238095238095,
+            "jaccardPct": 27.56756756756757,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "amazon",
+            "targetName": "Amazon",
+            "sharedTools": 45,
+            "shareOfRowPct": 71.42857142857143,
+            "jaccardPct": 39.473684210526315,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "etsy",
+            "targetName": "Etsy",
+            "sharedTools": 63,
+            "shareOfRowPct": 100,
+            "jaccardPct": 100,
+            "isDiagonal": true
+          },
+          {
+            "targetSlug": "tiktok-shop",
+            "targetName": "TikTok Shop",
+            "sharedTools": 40,
+            "shareOfRowPct": 63.49206349206349,
+            "jaccardPct": 50,
+            "isDiagonal": false
+          }
+        ]
+      },
+      {
+        "slug": "tiktok-shop",
+        "name": "TikTok Shop",
+        "toolCount": 57,
+        "cells": [
+          {
+            "targetSlug": "shopify",
+            "targetName": "Shopify",
+            "sharedTools": 48,
+            "shareOfRowPct": 84.21052631578947,
+            "jaccardPct": 12.631578947368421,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "woocommerce",
+            "targetName": "WooCommerce",
+            "sharedTools": 45,
+            "shareOfRowPct": 78.94736842105263,
+            "jaccardPct": 24.324324324324326,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "amazon",
+            "targetName": "Amazon",
+            "sharedTools": 47,
+            "shareOfRowPct": 82.45614035087719,
+            "jaccardPct": 44.339622641509436,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "etsy",
+            "targetName": "Etsy",
+            "sharedTools": 40,
+            "shareOfRowPct": 70.17543859649122,
+            "jaccardPct": 50,
+            "isDiagonal": false
+          },
+          {
+            "targetSlug": "tiktok-shop",
+            "targetName": "TikTok Shop",
+            "sharedTools": 57,
+            "shareOfRowPct": 100,
+            "jaccardPct": 100,
+            "isDiagonal": true
+          }
+        ]
+      }
+    ],
+    "topPairs": [
+      {
+        "platformA": "shopify",
+        "platformAName": "Shopify",
+        "platformB": "woocommerce",
+        "platformBName": "WooCommerce",
+        "sharedTools": 128,
+        "shareOfAPct": 34.50134770889488,
+        "shareOfBPct": 73.98843930635837,
+        "jaccardPct": 30.76923076923077
+      },
+      {
+        "platformA": "shopify",
+        "platformAName": "Shopify",
+        "platformB": "amazon",
+        "platformBName": "Amazon",
+        "sharedTools": 73,
+        "shareOfAPct": 19.67654986522911,
+        "shareOfBPct": 76.04166666666666,
+        "jaccardPct": 18.527918781725887
+      },
+      {
+        "platformA": "woocommerce",
+        "platformAName": "WooCommerce",
+        "platformB": "amazon",
+        "platformBName": "Amazon",
+        "sharedTools": 65,
+        "shareOfAPct": 37.57225433526011,
+        "shareOfBPct": 67.70833333333334,
+        "jaccardPct": 31.862745098039213
+      },
+      {
+        "platformA": "shopify",
+        "platformAName": "Shopify",
+        "platformB": "etsy",
+        "platformBName": "Etsy",
+        "sharedTools": 54,
+        "shareOfAPct": 14.555256064690028,
+        "shareOfBPct": 85.71428571428571,
+        "jaccardPct": 14.210526315789473
+      },
+      {
+        "platformA": "woocommerce",
+        "platformAName": "WooCommerce",
+        "platformB": "etsy",
+        "platformBName": "Etsy",
+        "sharedTools": 51,
+        "shareOfAPct": 29.47976878612717,
+        "shareOfBPct": 80.95238095238095,
+        "jaccardPct": 27.56756756756757
+      },
+      {
+        "platformA": "shopify",
+        "platformAName": "Shopify",
+        "platformB": "tiktok-shop",
+        "platformBName": "TikTok Shop",
+        "sharedTools": 48,
+        "shareOfAPct": 12.93800539083558,
+        "shareOfBPct": 84.21052631578947,
+        "jaccardPct": 12.631578947368421
+      },
+      {
+        "platformA": "amazon",
+        "platformAName": "Amazon",
+        "platformB": "tiktok-shop",
+        "platformBName": "TikTok Shop",
+        "sharedTools": 47,
+        "shareOfAPct": 48.95833333333333,
+        "shareOfBPct": 82.45614035087719,
+        "jaccardPct": 44.339622641509436
+      },
+      {
+        "platformA": "amazon",
+        "platformAName": "Amazon",
+        "platformB": "etsy",
+        "platformBName": "Etsy",
+        "sharedTools": 45,
+        "shareOfAPct": 46.875,
+        "shareOfBPct": 71.42857142857143,
+        "jaccardPct": 39.473684210526315
+      },
+      {
+        "platformA": "woocommerce",
+        "platformAName": "WooCommerce",
+        "platformB": "tiktok-shop",
+        "platformBName": "TikTok Shop",
+        "sharedTools": 45,
+        "shareOfAPct": 26.011560693641616,
+        "shareOfBPct": 78.94736842105263,
+        "jaccardPct": 24.324324324324326
+      },
+      {
+        "platformA": "etsy",
+        "platformAName": "Etsy",
+        "platformB": "tiktok-shop",
+        "platformBName": "TikTok Shop",
+        "sharedTools": 40,
+        "shareOfAPct": 63.49206349206349,
+        "shareOfBPct": 70.17543859649122,
+        "jaccardPct": 50
+      }
+    ]
+  },
+  "pricingByPlatform": [
+    {
+      "slug": "shopify",
+      "name": "Shopify",
+      "url": "https://gmv.dev/platforms/shopify",
+      "toolCount": 371,
+      "publicPricingCount": 349,
+      "publicPricingPct": 94.07008086253369,
+      "freeOrFreemiumCount": 218,
+      "freeOrFreemiumPct": 58.760107816711596,
+      "pricedSampleSize": 251,
+      "medianMonthlyUsd": 29,
+      "meanMonthlyUsd": 80.49402390438246,
+      "minMonthlyUsd": 3,
+      "maxMonthlyUsd": 2500,
+      "trialCount": 182,
+      "avgTrialDays": 13.659340659340659,
+      "modelBreakdown": [
+        {
+          "key": "free",
+          "label": "Free",
+          "count": 74,
+          "pct": 19.946091644204852
+        },
+        {
+          "key": "freemium",
+          "label": "Freemium",
+          "count": 140,
+          "pct": 37.735849056603776
+        },
+        {
+          "key": "subscription",
+          "label": "Subscription",
+          "count": 121,
+          "pct": 32.61455525606469
+        },
+        {
+          "key": "usage",
+          "label": "Usage-based",
+          "count": 14,
+          "pct": 3.7735849056603774
+        },
+        {
+          "key": "one_time",
+          "label": "One-time purchase",
+          "count": 3,
+          "pct": 0.8086253369272237
+        },
+        {
+          "key": "contact_or_unspecified",
+          "label": "Contact sales or unspecified",
+          "count": 19,
+          "pct": 5.121293800539084
+        }
+      ]
+    },
+    {
+      "slug": "woocommerce",
+      "name": "WooCommerce",
+      "url": "https://gmv.dev/platforms/woocommerce",
+      "toolCount": 173,
+      "publicPricingCount": 139,
+      "publicPricingPct": 80.34682080924856,
+      "freeOrFreemiumCount": 101,
+      "freeOrFreemiumPct": 58.38150289017341,
+      "pricedSampleSize": 66,
+      "medianMonthlyUsd": 29,
+      "meanMonthlyUsd": 110.17191919191919,
+      "minMonthlyUsd": 1,
+      "maxMonthlyUsd": 1995,
+      "trialCount": 47,
+      "avgTrialDays": 13.446808510638299,
+      "modelBreakdown": [
+        {
+          "key": "free",
+          "label": "Free",
+          "count": 61,
+          "pct": 35.26011560693642
+        },
+        {
+          "key": "freemium",
+          "label": "Freemium",
+          "count": 36,
+          "pct": 20.809248554913296
+        },
+        {
+          "key": "subscription",
+          "label": "Subscription",
+          "count": 34,
+          "pct": 19.653179190751445
+        },
+        {
+          "key": "usage",
+          "label": "Usage-based",
+          "count": 9,
+          "pct": 5.202312138728324
+        },
+        {
+          "key": "one_time",
+          "label": "One-time purchase",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "contact_or_unspecified",
+          "label": "Contact sales or unspecified",
+          "count": 33,
+          "pct": 19.07514450867052
+        }
+      ]
+    },
+    {
+      "slug": "amazon",
+      "name": "Amazon",
+      "url": "https://gmv.dev/platforms/amazon",
+      "toolCount": 96,
+      "publicPricingCount": 84,
+      "publicPricingPct": 87.5,
+      "freeOrFreemiumCount": 58,
+      "freeOrFreemiumPct": 60.416666666666664,
+      "pricedSampleSize": 34,
+      "medianMonthlyUsd": 39,
+      "meanMonthlyUsd": 126.67803921568627,
+      "minMonthlyUsd": 5.99,
+      "maxMonthlyUsd": 1995,
+      "trialCount": 26,
+      "avgTrialDays": 13.615384615384615,
+      "modelBreakdown": [
+        {
+          "key": "free",
+          "label": "Free",
+          "count": 46,
+          "pct": 47.91666666666667
+        },
+        {
+          "key": "freemium",
+          "label": "Freemium",
+          "count": 11,
+          "pct": 11.458333333333332
+        },
+        {
+          "key": "subscription",
+          "label": "Subscription",
+          "count": 26,
+          "pct": 27.083333333333332
+        },
+        {
+          "key": "usage",
+          "label": "Usage-based",
+          "count": 2,
+          "pct": 2.083333333333333
+        },
+        {
+          "key": "one_time",
+          "label": "One-time purchase",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "contact_or_unspecified",
+          "label": "Contact sales or unspecified",
+          "count": 11,
+          "pct": 11.458333333333332
+        }
+      ]
+    },
+    {
+      "slug": "etsy",
+      "name": "Etsy",
+      "url": "https://gmv.dev/platforms/etsy",
+      "toolCount": 63,
+      "publicPricingCount": 59,
+      "publicPricingPct": 93.65079365079364,
+      "freeOrFreemiumCount": 53,
+      "freeOrFreemiumPct": 84.12698412698413,
+      "pricedSampleSize": 18,
+      "medianMonthlyUsd": 19,
+      "meanMonthlyUsd": 20.041666666666668,
+      "minMonthlyUsd": 5.99,
+      "maxMonthlyUsd": 39,
+      "trialCount": 7,
+      "avgTrialDays": 15.285714285714286,
+      "modelBreakdown": [
+        {
+          "key": "free",
+          "label": "Free",
+          "count": 39,
+          "pct": 61.904761904761905
+        },
+        {
+          "key": "freemium",
+          "label": "Freemium",
+          "count": 13,
+          "pct": 20.634920634920633
+        },
+        {
+          "key": "subscription",
+          "label": "Subscription",
+          "count": 6,
+          "pct": 9.523809523809524
+        },
+        {
+          "key": "usage",
+          "label": "Usage-based",
+          "count": 1,
+          "pct": 1.5873015873015872
+        },
+        {
+          "key": "one_time",
+          "label": "One-time purchase",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "contact_or_unspecified",
+          "label": "Contact sales or unspecified",
+          "count": 4,
+          "pct": 6.349206349206349
+        }
+      ]
+    },
+    {
+      "slug": "tiktok-shop",
+      "name": "TikTok Shop",
+      "url": "https://gmv.dev/platforms/tiktok-shop",
+      "toolCount": 57,
+      "publicPricingCount": 52,
+      "publicPricingPct": 91.22807017543859,
+      "freeOrFreemiumCount": 44,
+      "freeOrFreemiumPct": 77.19298245614034,
+      "pricedSampleSize": 11,
+      "medianMonthlyUsd": 25,
+      "meanMonthlyUsd": 28.818181818181817,
+      "minMonthlyUsd": 6,
+      "maxMonthlyUsd": 59,
+      "trialCount": 6,
+      "avgTrialDays": 11,
+      "modelBreakdown": [
+        {
+          "key": "free",
+          "label": "Free",
+          "count": 37,
+          "pct": 64.91228070175438
+        },
+        {
+          "key": "freemium",
+          "label": "Freemium",
+          "count": 6,
+          "pct": 10.526315789473683
+        },
+        {
+          "key": "subscription",
+          "label": "Subscription",
+          "count": 5,
+          "pct": 8.771929824561402
+        },
+        {
+          "key": "usage",
+          "label": "Usage-based",
+          "count": 4,
+          "pct": 7.017543859649122
+        },
+        {
+          "key": "one_time",
+          "label": "One-time purchase",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "contact_or_unspecified",
+          "label": "Contact sales or unspecified",
+          "count": 5,
+          "pct": 8.771929824561402
+        }
+      ]
+    }
+  ],
+  "agentReadinessByPlatform": [
+    {
+      "slug": "shopify",
+      "name": "Shopify",
+      "url": "https://gmv.dev/platforms/shopify",
+      "toolCount": 371,
+      "agentReadyCount": 124,
+      "agentReadyPct": 33.42318059299191,
+      "mcpServerCount": 33,
+      "mcpCapableCount": 39,
+      "mcpCapablePct": 10.512129380053908,
+      "skillCount": 38,
+      "skillPct": 10.242587601078167,
+      "agentFormCount": 13,
+      "agentFormPct": 3.5040431266846364,
+      "mcpOrSkillCount": 77,
+      "mcpOrSkillPct": 20.754716981132077,
+      "apiCount": 82,
+      "apiPct": 22.10242587601078,
+      "claudeConnectorCount": 32,
+      "chatgptAppCount": 17,
+      "sidekickExtensionCount": 1,
+      "writeAccessCount": 75,
+      "writeAccessPct": 20.21563342318059,
+      "connectionBreakdown": [
+        {
+          "key": "oauth_app",
+          "label": "OAuth store app",
+          "count": 286,
+          "pct": 77.088948787062
+        },
+        {
+          "key": "local_agent",
+          "label": "Local agent / skill",
+          "count": 40,
+          "pct": 10.781671159029651
+        },
+        {
+          "key": "mcp_server",
+          "label": "MCP server",
+          "count": 26,
+          "pct": 7.008086253369273
+        },
+        {
+          "key": "api_key",
+          "label": "API key",
+          "count": 8,
+          "pct": 2.15633423180593
+        },
+        {
+          "key": "extension",
+          "label": "Browser extension",
+          "count": 1,
+          "pct": 0.2695417789757413
+        },
+        {
+          "key": "none",
+          "label": "No store access",
+          "count": 10,
+          "pct": 2.6954177897574128
+        }
+      ]
+    },
+    {
+      "slug": "woocommerce",
+      "name": "WooCommerce",
+      "url": "https://gmv.dev/platforms/woocommerce",
+      "toolCount": 173,
+      "agentReadyCount": 100,
+      "agentReadyPct": 57.80346820809249,
+      "mcpServerCount": 24,
+      "mcpCapableCount": 28,
+      "mcpCapablePct": 16.184971098265898,
+      "skillCount": 34,
+      "skillPct": 19.653179190751445,
+      "agentFormCount": 10,
+      "agentFormPct": 5.780346820809249,
+      "mcpOrSkillCount": 62,
+      "mcpOrSkillPct": 35.83815028901734,
+      "apiCount": 63,
+      "apiPct": 36.41618497109826,
+      "claudeConnectorCount": 26,
+      "chatgptAppCount": 14,
+      "sidekickExtensionCount": 0,
+      "writeAccessCount": 47,
+      "writeAccessPct": 27.167630057803464,
+      "connectionBreakdown": [
+        {
+          "key": "oauth_app",
+          "label": "OAuth store app",
+          "count": 101,
+          "pct": 58.38150289017341
+        },
+        {
+          "key": "local_agent",
+          "label": "Local agent / skill",
+          "count": 37,
+          "pct": 21.38728323699422
+        },
+        {
+          "key": "mcp_server",
+          "label": "MCP server",
+          "count": 20,
+          "pct": 11.560693641618498
+        },
+        {
+          "key": "api_key",
+          "label": "API key",
+          "count": 8,
+          "pct": 4.624277456647398
+        },
+        {
+          "key": "extension",
+          "label": "Browser extension",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "none",
+          "label": "No store access",
+          "count": 7,
+          "pct": 4.046242774566474
+        }
+      ]
+    },
+    {
+      "slug": "amazon",
+      "name": "Amazon",
+      "url": "https://gmv.dev/platforms/amazon",
+      "toolCount": 96,
+      "agentReadyCount": 70,
+      "agentReadyPct": 72.91666666666666,
+      "mcpServerCount": 16,
+      "mcpCapableCount": 19,
+      "mcpCapablePct": 19.791666666666664,
+      "skillCount": 38,
+      "skillPct": 39.58333333333333,
+      "agentFormCount": 3,
+      "agentFormPct": 3.125,
+      "mcpOrSkillCount": 57,
+      "mcpOrSkillPct": 59.375,
+      "apiCount": 29,
+      "apiPct": 30.208333333333332,
+      "claudeConnectorCount": 13,
+      "chatgptAppCount": 6,
+      "sidekickExtensionCount": 0,
+      "writeAccessCount": 14,
+      "writeAccessPct": 14.583333333333334,
+      "connectionBreakdown": [
+        {
+          "key": "oauth_app",
+          "label": "OAuth store app",
+          "count": 40,
+          "pct": 41.66666666666667
+        },
+        {
+          "key": "local_agent",
+          "label": "Local agent / skill",
+          "count": 36,
+          "pct": 37.5
+        },
+        {
+          "key": "mcp_server",
+          "label": "MCP server",
+          "count": 8,
+          "pct": 8.333333333333332
+        },
+        {
+          "key": "api_key",
+          "label": "API key",
+          "count": 6,
+          "pct": 6.25
+        },
+        {
+          "key": "extension",
+          "label": "Browser extension",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "none",
+          "label": "No store access",
+          "count": 6,
+          "pct": 6.25
+        }
+      ]
+    },
+    {
+      "slug": "etsy",
+      "name": "Etsy",
+      "url": "https://gmv.dev/platforms/etsy",
+      "toolCount": 63,
+      "agentReadyCount": 49,
+      "agentReadyPct": 77.77777777777779,
+      "mcpServerCount": 13,
+      "mcpCapableCount": 13,
+      "mcpCapablePct": 20.634920634920633,
+      "skillCount": 32,
+      "skillPct": 50.79365079365079,
+      "agentFormCount": 2,
+      "agentFormPct": 3.1746031746031744,
+      "mcpOrSkillCount": 45,
+      "mcpOrSkillPct": 71.42857142857143,
+      "apiCount": 13,
+      "apiPct": 20.634920634920633,
+      "claudeConnectorCount": 10,
+      "chatgptAppCount": 4,
+      "sidekickExtensionCount": 0,
+      "writeAccessCount": 10,
+      "writeAccessPct": 15.873015873015872,
+      "connectionBreakdown": [
+        {
+          "key": "oauth_app",
+          "label": "OAuth store app",
+          "count": 18,
+          "pct": 28.57142857142857
+        },
+        {
+          "key": "local_agent",
+          "label": "Local agent / skill",
+          "count": 33,
+          "pct": 52.38095238095239
+        },
+        {
+          "key": "mcp_server",
+          "label": "MCP server",
+          "count": 6,
+          "pct": 9.523809523809524
+        },
+        {
+          "key": "api_key",
+          "label": "API key",
+          "count": 1,
+          "pct": 1.5873015873015872
+        },
+        {
+          "key": "extension",
+          "label": "Browser extension",
+          "count": 1,
+          "pct": 1.5873015873015872
+        },
+        {
+          "key": "none",
+          "label": "No store access",
+          "count": 4,
+          "pct": 6.349206349206349
+        }
+      ]
+    },
+    {
+      "slug": "tiktok-shop",
+      "name": "TikTok Shop",
+      "url": "https://gmv.dev/platforms/tiktok-shop",
+      "toolCount": 57,
+      "agentReadyCount": 46,
+      "agentReadyPct": 80.7017543859649,
+      "mcpServerCount": 10,
+      "mcpCapableCount": 11,
+      "mcpCapablePct": 19.298245614035086,
+      "skillCount": 31,
+      "skillPct": 54.385964912280706,
+      "agentFormCount": 0,
+      "agentFormPct": 0,
+      "mcpOrSkillCount": 42,
+      "mcpOrSkillPct": 73.68421052631578,
+      "apiCount": 12,
+      "apiPct": 21.052631578947366,
+      "claudeConnectorCount": 8,
+      "chatgptAppCount": 4,
+      "sidekickExtensionCount": 0,
+      "writeAccessCount": 5,
+      "writeAccessPct": 8.771929824561402,
+      "connectionBreakdown": [
+        {
+          "key": "oauth_app",
+          "label": "OAuth store app",
+          "count": 11,
+          "pct": 19.298245614035086
+        },
+        {
+          "key": "local_agent",
+          "label": "Local agent / skill",
+          "count": 33,
+          "pct": 57.89473684210527
+        },
+        {
+          "key": "mcp_server",
+          "label": "MCP server",
+          "count": 5,
+          "pct": 8.771929824561402
+        },
+        {
+          "key": "api_key",
+          "label": "API key",
+          "count": 2,
+          "pct": 3.508771929824561
+        },
+        {
+          "key": "extension",
+          "label": "Browser extension",
+          "count": 0,
+          "pct": 0
+        },
+        {
+          "key": "none",
+          "label": "No store access",
+          "count": 6,
+          "pct": 10.526315789473683
+        }
+      ]
+    }
+  ],
+  "taskCoverage": {
+    "totalPublishedTasks": 47,
+    "tasksWithActiveTools": 42,
+    "zeroSupplyTasks": 5,
+    "platformGapSummary": [
+      {
+        "slug": "shopify",
+        "name": "Shopify",
+        "url": "https://gmv.dev/platforms/shopify",
+        "coveredPublishedTasks": 39,
+        "uncoveredPublishedTasks": 8,
+        "coveragePct": 82.97872340425532
+      },
+      {
+        "slug": "woocommerce",
+        "name": "WooCommerce",
+        "url": "https://gmv.dev/platforms/woocommerce",
+        "coveredPublishedTasks": 36,
+        "uncoveredPublishedTasks": 11,
+        "coveragePct": 76.59574468085107
+      },
+      {
+        "slug": "amazon",
+        "name": "Amazon",
+        "url": "https://gmv.dev/platforms/amazon",
+        "coveredPublishedTasks": 27,
+        "uncoveredPublishedTasks": 20,
+        "coveragePct": 57.446808510638306
+      },
+      {
+        "slug": "etsy",
+        "name": "Etsy",
+        "url": "https://gmv.dev/platforms/etsy",
+        "coveredPublishedTasks": 29,
+        "uncoveredPublishedTasks": 18,
+        "coveragePct": 61.702127659574465
+      },
+      {
+        "slug": "tiktok-shop",
+        "name": "TikTok Shop",
+        "url": "https://gmv.dev/platforms/tiktok-shop",
+        "coveredPublishedTasks": 25,
+        "uncoveredPublishedTasks": 22,
+        "coveragePct": 53.191489361702125
+      }
+    ],
+    "topTasks": [
+      {
+        "slug": "generate-product-scene-images",
+        "name": "Product scene images",
+        "url": "https://gmv.dev/tasks/generate-product-scene-images",
+        "totalTools": 57,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 40,
+          "woocommerce": 26,
+          "amazon": 24,
+          "etsy": 23,
+          "tiktok-shop": 23
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "write-product-descriptions",
+        "name": "AI listing & SEO copy",
+        "url": "https://gmv.dev/tasks/write-product-descriptions",
+        "totalTools": 52,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 34,
+          "woocommerce": 18,
+          "amazon": 14,
+          "etsy": 12,
+          "tiktok-shop": 6
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "inventory-forecasting",
+        "name": "AI inventory & ops",
+        "url": "https://gmv.dev/tasks/inventory-forecasting",
+        "totalTools": 47,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 38,
+          "woocommerce": 17,
+          "amazon": 14,
+          "etsy": 4,
+          "tiktok-shop": 4
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "automate-support-replies",
+        "name": "AI support agents",
+        "url": "https://gmv.dev/tasks/automate-support-replies",
+        "totalTools": 44,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 32,
+          "woocommerce": 18,
+          "amazon": 1,
+          "etsy": 1,
+          "tiktok-shop": 1
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "upsell-cross-sell",
+        "name": "Upsell & cross-sell",
+        "url": "https://gmv.dev/tasks/upsell-cross-sell",
+        "totalTools": 44,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 40,
+          "woocommerce": 12,
+          "amazon": 1,
+          "etsy": 1,
+          "tiktok-shop": 1
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "profit-tracking",
+        "name": "Profit tracking",
+        "url": "https://gmv.dev/tasks/profit-tracking",
+        "totalTools": 38,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 26,
+          "woocommerce": 16,
+          "amazon": 15,
+          "etsy": 4,
+          "tiktok-shop": 5
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "email-marketing-automation",
+        "name": "Email automation",
+        "url": "https://gmv.dev/tasks/email-marketing-automation",
+        "totalTools": 34,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 30,
+          "woocommerce": 15,
+          "amazon": 3,
+          "etsy": 4,
+          "tiktok-shop": 3
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "find-winning-products",
+        "name": "Product research",
+        "url": "https://gmv.dev/tasks/find-winning-products",
+        "totalTools": 24,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 9,
+          "woocommerce": 4,
+          "amazon": 12,
+          "etsy": 5,
+          "tiktok-shop": 11
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "build-landing-pages",
+        "name": "Landing pages",
+        "url": "https://gmv.dev/tasks/build-landing-pages",
+        "totalTools": 23,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 14,
+          "woocommerce": 4,
+          "amazon": 2,
+          "etsy": 2,
+          "tiktok-shop": 1
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "marketing-attribution",
+        "name": "Ad attribution",
+        "url": "https://gmv.dev/tasks/marketing-attribution",
+        "totalTools": 23,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 18,
+          "woocommerce": 11,
+          "amazon": 7,
+          "etsy": 4,
+          "tiktok-shop": 4
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "show-product-reviews",
+        "name": "Product reviews",
+        "url": "https://gmv.dev/tasks/show-product-reviews",
+        "totalTools": 18,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 17,
+          "woocommerce": 8,
+          "amazon": 9,
+          "etsy": 8,
+          "tiktok-shop": 9
+        },
+        "missingPlatforms": []
+      },
+      {
+        "slug": "get-recommended-by-ai-assistants",
+        "name": "AI assistant visibility",
+        "url": "https://gmv.dev/tasks/get-recommended-by-ai-assistants",
+        "totalTools": 17,
+        "mappedPlatformCount": 5,
+        "platformCounts": {
+          "shopify": 12,
+          "woocommerce": 4,
+          "amazon": 5,
+          "etsy": 3,
+          "tiktok-shop": 3
+        },
+        "missingPlatforms": []
+      }
+    ],
+    "whiteSpaceGaps": [
+      {
+        "slug": "monitor-checkout-health",
+        "name": "Monitor checkout health",
+        "url": "https://gmv.dev/tasks/monitor-checkout-health",
+        "totalTools": 0,
+        "mappedPlatformCount": 0,
+        "platformCounts": {
+          "shopify": 0,
+          "woocommerce": 0,
+          "amazon": 0,
+          "etsy": 0,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "shopify",
+            "name": "Shopify"
+          },
+          {
+            "slug": "woocommerce",
+            "name": "WooCommerce"
+          },
+          {
+            "slug": "amazon",
+            "name": "Amazon"
+          },
+          {
+            "slug": "etsy",
+            "name": "Etsy"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      },
+      {
+        "slug": "offer-online-coloring-pages",
+        "name": "Offer online coloring pages",
+        "url": "https://gmv.dev/tasks/offer-online-coloring-pages",
+        "totalTools": 0,
+        "mappedPlatformCount": 0,
+        "platformCounts": {
+          "shopify": 0,
+          "woocommerce": 0,
+          "amazon": 0,
+          "etsy": 0,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "shopify",
+            "name": "Shopify"
+          },
+          {
+            "slug": "woocommerce",
+            "name": "WooCommerce"
+          },
+          {
+            "slug": "amazon",
+            "name": "Amazon"
+          },
+          {
+            "slug": "etsy",
+            "name": "Etsy"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      },
+      {
+        "slug": "restrict-shipping-by-region",
+        "name": "Restrict shipping by region",
+        "url": "https://gmv.dev/tasks/restrict-shipping-by-region",
+        "totalTools": 0,
+        "mappedPlatformCount": 0,
+        "platformCounts": {
+          "shopify": 0,
+          "woocommerce": 0,
+          "amazon": 0,
+          "etsy": 0,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "shopify",
+            "name": "Shopify"
+          },
+          {
+            "slug": "woocommerce",
+            "name": "WooCommerce"
+          },
+          {
+            "slug": "amazon",
+            "name": "Amazon"
+          },
+          {
+            "slug": "etsy",
+            "name": "Etsy"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      },
+      {
+        "slug": "run-live-product-auctions",
+        "name": "Run live product auctions",
+        "url": "https://gmv.dev/tasks/run-live-product-auctions",
+        "totalTools": 0,
+        "mappedPlatformCount": 0,
+        "platformCounts": {
+          "shopify": 0,
+          "woocommerce": 0,
+          "amazon": 0,
+          "etsy": 0,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "shopify",
+            "name": "Shopify"
+          },
+          {
+            "slug": "woocommerce",
+            "name": "WooCommerce"
+          },
+          {
+            "slug": "amazon",
+            "name": "Amazon"
+          },
+          {
+            "slug": "etsy",
+            "name": "Etsy"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      },
+      {
+        "slug": "sync-tracking-numbers-from-carrier-csv",
+        "name": "Sync tracking numbers from carrier CSV files",
+        "url": "https://gmv.dev/tasks/sync-tracking-numbers-from-carrier-csv",
+        "totalTools": 0,
+        "mappedPlatformCount": 0,
+        "platformCounts": {
+          "shopify": 0,
+          "woocommerce": 0,
+          "amazon": 0,
+          "etsy": 0,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "shopify",
+            "name": "Shopify"
+          },
+          {
+            "slug": "woocommerce",
+            "name": "WooCommerce"
+          },
+          {
+            "slug": "amazon",
+            "name": "Amazon"
+          },
+          {
+            "slug": "etsy",
+            "name": "Etsy"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      },
+      {
+        "slug": "automate-browser-tasks-with-ai",
+        "name": "Automate browser tasks with AI",
+        "url": "https://gmv.dev/tasks/automate-browser-tasks-with-ai",
+        "totalTools": 1,
+        "mappedPlatformCount": 1,
+        "platformCounts": {
+          "shopify": 0,
+          "woocommerce": 0,
+          "amazon": 0,
+          "etsy": 1,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "shopify",
+            "name": "Shopify"
+          },
+          {
+            "slug": "woocommerce",
+            "name": "WooCommerce"
+          },
+          {
+            "slug": "amazon",
+            "name": "Amazon"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      },
+      {
+        "slug": "follow-marketplace-seller-news",
+        "name": "Follow marketplace seller news and updates",
+        "url": "https://gmv.dev/tasks/follow-marketplace-seller-news",
+        "totalTools": 1,
+        "mappedPlatformCount": 1,
+        "platformCounts": {
+          "shopify": 0,
+          "woocommerce": 0,
+          "amazon": 1,
+          "etsy": 0,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "shopify",
+            "name": "Shopify"
+          },
+          {
+            "slug": "woocommerce",
+            "name": "WooCommerce"
+          },
+          {
+            "slug": "etsy",
+            "name": "Etsy"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      },
+      {
+        "slug": "manage-redirects-and-fix-broken-links",
+        "name": "Manage redirects and fix broken links",
+        "url": "https://gmv.dev/tasks/manage-redirects-and-fix-broken-links",
+        "totalTools": 1,
+        "mappedPlatformCount": 1,
+        "platformCounts": {
+          "shopify": 1,
+          "woocommerce": 0,
+          "amazon": 0,
+          "etsy": 0,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "woocommerce",
+            "name": "WooCommerce"
+          },
+          {
+            "slug": "amazon",
+            "name": "Amazon"
+          },
+          {
+            "slug": "etsy",
+            "name": "Etsy"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      },
+      {
+        "slug": "offer-product-customization",
+        "name": "Offer product customization",
+        "url": "https://gmv.dev/tasks/offer-product-customization",
+        "totalTools": 1,
+        "mappedPlatformCount": 1,
+        "platformCounts": {
+          "shopify": 1,
+          "woocommerce": 0,
+          "amazon": 0,
+          "etsy": 0,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "woocommerce",
+            "name": "WooCommerce"
+          },
+          {
+            "slug": "amazon",
+            "name": "Amazon"
+          },
+          {
+            "slug": "etsy",
+            "name": "Etsy"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      },
+      {
+        "slug": "build-storefront-apps-with-ai",
+        "name": "Build storefront apps with AI",
+        "url": "https://gmv.dev/tasks/build-storefront-apps-with-ai",
+        "totalTools": 2,
+        "mappedPlatformCount": 1,
+        "platformCounts": {
+          "shopify": 0,
+          "woocommerce": 1,
+          "amazon": 0,
+          "etsy": 0,
+          "tiktok-shop": 0
+        },
+        "missingPlatforms": [
+          {
+            "slug": "shopify",
+            "name": "Shopify"
+          },
+          {
+            "slug": "amazon",
+            "name": "Amazon"
+          },
+          {
+            "slug": "etsy",
+            "name": "Etsy"
+          },
+          {
+            "slug": "tiktok-shop",
+            "name": "TikTok Shop"
+          }
+        ]
+      }
+    ]
+  }
+}

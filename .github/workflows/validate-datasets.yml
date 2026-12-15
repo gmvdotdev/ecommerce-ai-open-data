@@ -1,0 +1,54 @@
+name: Validate Open Datasets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Verify SHA-256 checksums, JSON/CSV integrity, and citation metadata
+        run: |
+          python3 - <<'PY'
+          import csv, hashlib, json, os
+
+          # 1. Verify SHA256SUMS.txt
+          with open("SHA256SUMS.txt", encoding="utf-8") as f:
+              entries = [line.strip().split(None, 1) for line in f if line.strip()]
+          assert len(entries) == 6, f"Expected 6 checksum entries, got {len(entries)}"
+          for expected_sha, rel_path in entries:
+              assert os.path.isfile(rel_path), f"Missing {rel_path}"
+              actual = hashlib.sha256(open(rel_path, "rb").read()).hexdigest()
+              assert actual == expected_sha, f"Checksum mismatch for {rel_path}"
+              if rel_path.endswith(".json"):
+                  data = json.load(open(rel_path, encoding="utf-8"))
+                  assert data.get("license") == "CC-BY-4.0", f"Missing CC-BY-4.0 license in {rel_path}"
+                  assert "https://gmv.dev/" in data.get("sourceUrl", ""), f"Invalid sourceUrl in {rel_path}"
+              elif rel_path.endswith(".csv"):
+                  with open(rel_path, encoding="utf-8", newline="") as cf:
+                      rows = list(csv.reader(cf))
+                  assert len(rows) >= 2, f"CSV too short: {rel_path}"
+                  col_count = len(rows[0])
+                  for idx, r in enumerate(rows[1:], 2):
+                      assert len(r) == col_count, f"{rel_path}:{idx} column mismatch ({len(r)} != {col_count})"
+
+          # 2. Validate .zenodo.json & CITATION.cff presence
+          z = json.load(open(".zenodo.json", encoding="utf-8"))
+          assert z.get("license") == "cc-by-4.0"
+          assert z.get("upload_type") == "dataset"
+          assert os.path.isfile("CITATION.cff")
+          assert os.path.isfile("LICENSE")
+          assert os.path.isfile("METHOD.md")
+          print("ALL 6 DATASETS, CHECKSUMS, AND METADATA VALIDATED OK.")
+          PY

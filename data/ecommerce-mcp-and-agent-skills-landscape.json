@@ -1,0 +1,418 @@
+{
+  "title": "2026 E-Commerce MCP & Agent Skills Landscape",
+  "description": "Explore live counts for e-commerce MCP servers, Agent Skills, and agents by platform, workflow, source, and license.",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "GMV Research (https://gmv.dev/reports/ecommerce-mcp-and-agent-skills-landscape)",
+  "sourceUrl": "https://gmv.dev/reports/ecommerce-mcp-and-agent-skills-landscape",
+  "generatedAt": "2026-12-15T03:41:34.719Z",
+  "summary": {
+    "totalActiveTools": 489,
+    "aiNativeCount": 129,
+    "aiNativePct": 26.380368098159508,
+    "mcpCount": 53,
+    "skillCount": 61,
+    "agentCount": 15,
+    "officialSkillOrMcpCount": 59,
+    "communityCount": 55,
+    "platformsCoveredCount": 6
+  },
+  "formBreakdown": [
+    {
+      "key": "app",
+      "label": "App",
+      "count": 286,
+      "pct": 58.48670756646217
+    },
+    {
+      "key": "web",
+      "label": "Web tool",
+      "count": 72,
+      "pct": 14.723926380368098
+    },
+    {
+      "key": "agent",
+      "label": "Agent",
+      "count": 15,
+      "pct": 3.067484662576687
+    },
+    {
+      "key": "mcp",
+      "label": "MCP server",
+      "count": 53,
+      "pct": 10.838445807770961
+    },
+    {
+      "key": "skill",
+      "label": "Agent Skill",
+      "count": 61,
+      "pct": 12.474437627811861
+    },
+    {
+      "key": "api",
+      "label": "API",
+      "count": 1,
+      "pct": 0.2044989775051125
+    },
+    {
+      "key": "extension",
+      "label": "Extension",
+      "count": 1,
+      "pct": 0.2044989775051125
+    }
+  ],
+  "platformMatrix": [
+    {
+      "slug": "shopify",
+      "name": "Shopify",
+      "url": "https://gmv.dev/platforms/shopify",
+      "mcpCount": 33,
+      "skillCount": 38,
+      "agentCount": 13,
+      "totalTools": 371
+    },
+    {
+      "slug": "woocommerce",
+      "name": "WooCommerce",
+      "url": "https://gmv.dev/platforms/woocommerce",
+      "mcpCount": 24,
+      "skillCount": 34,
+      "agentCount": 10,
+      "totalTools": 173
+    },
+    {
+      "slug": "amazon",
+      "name": "Amazon",
+      "url": "https://gmv.dev/platforms/amazon",
+      "mcpCount": 16,
+      "skillCount": 38,
+      "agentCount": 3,
+      "totalTools": 96
+    },
+    {
+      "slug": "etsy",
+      "name": "Etsy",
+      "url": "https://gmv.dev/platforms/etsy",
+      "mcpCount": 13,
+      "skillCount": 32,
+      "agentCount": 2,
+      "totalTools": 63
+    },
+    {
+      "slug": "tiktok-shop",
+      "name": "TikTok Shop",
+      "url": "https://gmv.dev/platforms/tiktok-shop",
+      "mcpCount": 10,
+      "skillCount": 31,
+      "agentCount": 0,
+      "totalTools": 57
+    },
+    {
+      "slug": "stripe",
+      "name": "Stripe",
+      "url": "https://gmv.dev/platforms/stripe",
+      "mcpCount": 1,
+      "skillCount": 0,
+      "agentCount": 0,
+      "totalTools": 1
+    }
+  ],
+  "topAutomatedTasks": [
+    {
+      "slug": "generate-product-scene-images",
+      "name": "Product scene images",
+      "url": "https://gmv.dev/tasks/generate-product-scene-images",
+      "aiNativeCount": 28,
+      "representatives": [
+        {
+          "slug": "ai-creator-reaction-hook-video",
+          "name": "AI Creator Reaction Hook Video",
+          "url": "https://gmv.dev/tools/ai-creator-reaction-hook-video"
+        }
+      ]
+    },
+    {
+      "slug": "profit-tracking",
+      "name": "Profit tracking",
+      "url": "https://gmv.dev/tasks/profit-tracking",
+      "aiNativeCount": 23,
+      "representatives": [
+        {
+          "slug": "gmv-ecommerce-profit-mcp",
+          "name": "GMV E-Commerce Profit & Growth MCP",
+          "url": "https://gmv.dev/tools/gmv-ecommerce-profit-mcp"
+        },
+        {
+          "slug": "sales-profit-health-audit",
+          "name": "Sales & Profit Health Audit",
+          "url": "https://gmv.dev/tools/sales-profit-health-audit"
+        }
+      ]
+    },
+    {
+      "slug": "write-product-descriptions",
+      "name": "AI listing & SEO copy",
+      "url": "https://gmv.dev/tasks/write-product-descriptions",
+      "aiNativeCount": 19,
+      "representatives": [
+        {
+          "slug": "gmv-ecommerce-toolkit-mcp",
+          "name": "GMV E-Commerce Toolkit MCP",
+          "url": "https://gmv.dev/tools/gmv-ecommerce-toolkit-mcp"
+        },
+        {
+          "slug": "amazon-aplus-comparison-kit",
+          "name": "Amazon A+ Comparison Kit",
+          "url": "https://gmv.dev/tools/amazon-aplus-comparison-kit"
+        }
+      ]
+    },
+    {
+      "slug": "inventory-forecasting",
+      "name": "AI inventory & ops",
+      "url": "https://gmv.dev/tasks/inventory-forecasting",
+      "aiNativeCount": 14,
+      "representatives": [
+        {
+          "slug": "amazon-sp-api-mcp",
+          "name": "Amazon SP-API MCP",
+          "url": "https://gmv.dev/tools/amazon-sp-api-mcp"
+        },
+        {
+          "slug": "inventory-abc-reorder-planner",
+          "name": "Inventory ABC & Reorder Planner",
+          "url": "https://gmv.dev/tools/inventory-abc-reorder-planner"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-ppc-management",
+      "name": "Amazon PPC management",
+      "url": "https://gmv.dev/tasks/amazon-ppc-management",
+      "aiNativeCount": 13,
+      "representatives": [
+        {
+          "slug": "seller-ai",
+          "name": "seller-ai",
+          "url": "https://gmv.dev/tools/seller-ai"
+        },
+        {
+          "slug": "skills",
+          "name": "skills",
+          "url": "https://gmv.dev/tools/skills"
+        }
+      ]
+    },
+    {
+      "slug": "marketing-attribution",
+      "name": "Ad attribution",
+      "url": "https://gmv.dev/tasks/marketing-attribution",
+      "aiNativeCount": 13,
+      "representatives": [
+        {
+          "slug": "google-analytics-ecom-mcp",
+          "name": "GA4 E-Commerce MCP",
+          "url": "https://gmv.dev/tools/google-analytics-ecom-mcp"
+        },
+        {
+          "slug": "meta-google-ads-roas-audit",
+          "name": "Meta, Google & TikTok Ads ROAS Audit",
+          "url": "https://gmv.dev/tools/meta-google-ads-roas-audit"
+        }
+      ]
+    },
+    {
+      "slug": "automate-support-replies",
+      "name": "AI support agents",
+      "url": "https://gmv.dev/tasks/automate-support-replies",
+      "aiNativeCount": 12,
+      "representatives": [
+        {
+          "slug": "gorgias-mcp",
+          "name": "Gorgias MCP",
+          "url": "https://gmv.dev/tools/gorgias-mcp"
+        },
+        {
+          "slug": "wismo-returns-support-playbook",
+          "name": "WISMO & Returns Support Playbook",
+          "url": "https://gmv.dev/tools/wismo-returns-support-playbook"
+        }
+      ]
+    },
+    {
+      "slug": "build-landing-pages",
+      "name": "Landing pages",
+      "url": "https://gmv.dev/tasks/build-landing-pages",
+      "aiNativeCount": 12,
+      "representatives": [
+        {
+          "slug": "shopify-dev-mcp",
+          "name": "Shopify Dev MCP",
+          "url": "https://gmv.dev/tools/shopify-dev-mcp"
+        },
+        {
+          "slug": "checkout-trust-urgency-kit",
+          "name": "Checkout Trust & Urgency Kit",
+          "url": "https://gmv.dev/tools/checkout-trust-urgency-kit"
+        }
+      ]
+    },
+    {
+      "slug": "find-winning-products",
+      "name": "Product research",
+      "url": "https://gmv.dev/tasks/find-winning-products",
+      "aiNativeCount": 11,
+      "representatives": [
+        {
+          "slug": "gmv-directory-mcp",
+          "name": "GMV Directory MCP",
+          "url": "https://gmv.dev/tools/gmv-directory-mcp"
+        },
+        {
+          "slug": "nexscope-ecommerce-skills",
+          "name": "Nexscope E-Commerce Skills",
+          "url": "https://gmv.dev/tools/nexscope-ecommerce-skills"
+        }
+      ]
+    },
+    {
+      "slug": "get-recommended-by-ai-assistants",
+      "name": "AI assistant visibility",
+      "url": "https://gmv.dev/tasks/get-recommended-by-ai-assistants",
+      "aiNativeCount": 8,
+      "representatives": [
+        {
+          "slug": "perplexity-merchant-mcp",
+          "name": "Perplexity Merchant MCP",
+          "url": "https://gmv.dev/tools/perplexity-merchant-mcp"
+        },
+        {
+          "slug": "kostja-marketing-skills",
+          "name": "Marketing & SEO Agent Skills",
+          "url": "https://gmv.dev/tools/kostja-marketing-skills"
+        }
+      ]
+    },
+    {
+      "slug": "show-product-reviews",
+      "name": "Product reviews",
+      "url": "https://gmv.dev/tasks/show-product-reviews",
+      "aiNativeCount": 8,
+      "representatives": [
+        {
+          "slug": "fake-podcast-hook-video",
+          "name": "Fake Podcast Hook Video",
+          "url": "https://gmv.dev/tools/fake-podcast-hook-video"
+        }
+      ]
+    },
+    {
+      "slug": "fraud-and-chargebacks",
+      "name": "Fraud & chargebacks",
+      "url": "https://gmv.dev/tasks/fraud-and-chargebacks",
+      "aiNativeCount": 6,
+      "representatives": [
+        {
+          "slug": "adyen-mcp",
+          "name": "Adyen MCP Server",
+          "url": "https://gmv.dev/tools/adyen-mcp"
+        },
+        {
+          "slug": "chargeback-fraud-evidence-kit",
+          "name": "Chargeback & Fraud Evidence Kit",
+          "url": "https://gmv.dev/tools/chargeback-fraud-evidence-kit"
+        }
+      ]
+    }
+  ],
+  "licenseBreakdown": [
+    {
+      "key": "MIT",
+      "label": "MIT",
+      "count": 92,
+      "pct": 80.7017543859649
+    },
+    {
+      "key": "Apache-2.0",
+      "label": "Apache-2.0",
+      "count": 7,
+      "pct": 6.140350877192982
+    },
+    {
+      "key": "other",
+      "label": "Other licenses",
+      "count": 5,
+      "pct": 4.385964912280701
+    },
+    {
+      "key": "unspecified",
+      "label": "Unspecified",
+      "count": 10,
+      "pct": 8.771929824561402
+    }
+  ],
+  "representativeMcps": [
+    {
+      "slug": "gmv-ecommerce-profit-mcp",
+      "name": "GMV E-Commerce Profit & Growth MCP",
+      "url": "https://gmv.dev/tools/gmv-ecommerce-profit-mcp"
+    },
+    {
+      "slug": "gmv-storefront-cro-mcp",
+      "name": "GMV Storefront CRO & SEO MCP",
+      "url": "https://gmv.dev/tools/gmv-storefront-cro-mcp"
+    },
+    {
+      "slug": "gmv-ecommerce-toolkit-mcp",
+      "name": "GMV E-Commerce Toolkit MCP",
+      "url": "https://gmv.dev/tools/gmv-ecommerce-toolkit-mcp"
+    },
+    {
+      "slug": "gmv-directory-mcp",
+      "name": "GMV Directory MCP",
+      "url": "https://gmv.dev/tools/gmv-directory-mcp"
+    },
+    {
+      "slug": "shopify-storefront-mcp",
+      "name": "Shopify Storefront MCP",
+      "url": "https://gmv.dev/tools/shopify-storefront-mcp"
+    },
+    {
+      "slug": "klaviyo-mcp",
+      "name": "Klaviyo MCP",
+      "url": "https://gmv.dev/tools/klaviyo-mcp"
+    }
+  ],
+  "openSkills": [
+    {
+      "slug": "ai-creator-reaction-hook-video",
+      "name": "AI Creator Reaction Hook Video",
+      "url": "https://gmv.dev/tools/ai-creator-reaction-hook-video"
+    },
+    {
+      "slug": "before-after-ugc-split-video",
+      "name": "Before & After UGC Split Video",
+      "url": "https://gmv.dev/tools/before-after-ugc-split-video"
+    },
+    {
+      "slug": "founder-story-hook-video",
+      "name": "Founder Story Hook Video",
+      "url": "https://gmv.dev/tools/founder-story-hook-video"
+    },
+    {
+      "slug": "clinical-ingredient-carousel-ad",
+      "name": "Clinical Ingredient & 3-Reasons-Why Ad",
+      "url": "https://gmv.dev/tools/clinical-ingredient-carousel-ad"
+    },
+    {
+      "slug": "meta-google-ads-roas-audit",
+      "name": "Meta, Google & TikTok Ads ROAS Audit",
+      "url": "https://gmv.dev/tools/meta-google-ads-roas-audit"
+    },
+    {
+      "slug": "ugc-talking-head-pitch-video",
+      "name": "UGC Talking-Head Pitch Video",
+      "url": "https://gmv.dev/tools/ugc-talking-head-pitch-video"
+    }
+  ]
+}

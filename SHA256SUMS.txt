@@ -1,0 +1,6 @@
+8eaf546876d0608ae54580517009b2d978c981aa7fd1eca214a3a2c8a8db68da  data/ecommerce-ai-pricing-index.csv
+fa983f85bd91e7c32536323933616847896cab059215b95be3d91b47e80b1134  data/ecommerce-ai-pricing-index.json
+a74aa3b662d9bdc4351e79253a11c93c4932d70f506766702f035ef6c5ccb93a  data/ecommerce-mcp-and-agent-skills-landscape.csv
+0a89bd138c5fcbe2df807a68e3ac9de2a86bdbfdfb96bb7d908bae72f96939a6  data/ecommerce-mcp-and-agent-skills-landscape.json
+c2ba14d504b26e8eb3a54ef916b8d13cddd09f4865eb3d0924a287d6f8ae85ba  data/ecommerce-platform-ai-ecosystem-comparison.csv
+befcd3c06576b91fbeb11cf881c0230b85887caae1fca1d6dfaa0a259c7559d9  data/ecommerce-platform-ai-ecosystem-comparison.json

@@ -1,0 +1,337 @@
+{
+  "title": "2026 E-Commerce AI Tool Pricing & Free Tier Index",
+  "description": "Compare free tiers, starting prices, and trial lengths across active e-commerce AI tools, with monthly USD benchmarks by merchant task.",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "GMV Research (https://gmv.dev/reports/ecommerce-ai-pricing-index)",
+  "sourceUrl": "https://gmv.dev/reports/ecommerce-ai-pricing-index",
+  "generatedAt": "2026-12-15T03:41:32.193Z",
+  "summary": {
+    "totalTools": 489,
+    "withPublicPricing": 435,
+    "freeOrFreemiumCount": 282,
+    "freeOrFreemiumPct": 57.668711656441715,
+    "medianMonthlyUsd": 29,
+    "monthlyPriceCount": 293,
+    "avgTrialDays": 13.353535353535353,
+    "trialCount": 198
+  },
+  "pricingModels": [
+    {
+      "key": "free",
+      "label": "Free",
+      "count": 109,
+      "pct": 22.290388548057262
+    },
+    {
+      "key": "freemium",
+      "label": "Freemium",
+      "count": 169,
+      "pct": 34.56032719836401
+    },
+    {
+      "key": "subscription",
+      "label": "Subscription",
+      "count": 141,
+      "pct": 28.834355828220858
+    },
+    {
+      "key": "usage",
+      "label": "Usage-based",
+      "count": 16,
+      "pct": 3.2719836400818
+    },
+    {
+      "key": "one_time",
+      "label": "One-time purchase",
+      "count": 3,
+      "pct": 0.6134969325153374
+    },
+    {
+      "key": "contact_or_unspecified",
+      "label": "Contact sales or unspecified",
+      "count": 51,
+      "pct": 10.429447852760736
+    }
+  ],
+  "byTask": [
+    {
+      "slug": "generate-product-scene-images",
+      "name": "Product scene images",
+      "url": "https://gmv.dev/tasks/generate-product-scene-images",
+      "toolCount": 57,
+      "freeOrFreemiumPct": 77.19298245614034,
+      "medianMonthlyUsd": 24,
+      "minMonthlyUsd": 5,
+      "representative": {
+        "slug": "ai-creator-reaction-hook-video",
+        "name": "AI Creator Reaction Hook Video",
+        "url": "https://gmv.dev/tools/ai-creator-reaction-hook-video"
+      }
+    },
+    {
+      "slug": "write-product-descriptions",
+      "name": "AI listing & SEO copy",
+      "url": "https://gmv.dev/tasks/write-product-descriptions",
+      "toolCount": 52,
+      "freeOrFreemiumPct": 71.15384615384616,
+      "medianMonthlyUsd": 19.99,
+      "minMonthlyUsd": 1,
+      "representative": {
+        "slug": "gmv-ecommerce-toolkit-mcp",
+        "name": "GMV E-Commerce Toolkit MCP",
+        "url": "https://gmv.dev/tools/gmv-ecommerce-toolkit-mcp"
+      }
+    },
+    {
+      "slug": "inventory-forecasting",
+      "name": "AI inventory & ops",
+      "url": "https://gmv.dev/tasks/inventory-forecasting",
+      "toolCount": 47,
+      "freeOrFreemiumPct": 53.191489361702125,
+      "medianMonthlyUsd": 48,
+      "minMonthlyUsd": 3.99,
+      "representative": {
+        "slug": "amazon-sp-api-mcp",
+        "name": "Amazon SP-API MCP",
+        "url": "https://gmv.dev/tools/amazon-sp-api-mcp"
+      }
+    },
+    {
+      "slug": "automate-support-replies",
+      "name": "AI support agents",
+      "url": "https://gmv.dev/tasks/automate-support-replies",
+      "toolCount": 44,
+      "freeOrFreemiumPct": 47.72727272727273,
+      "medianMonthlyUsd": 30,
+      "minMonthlyUsd": 10,
+      "representative": {
+        "slug": "gorgias-mcp",
+        "name": "Gorgias MCP",
+        "url": "https://gmv.dev/tools/gorgias-mcp"
+      }
+    },
+    {
+      "slug": "upsell-cross-sell",
+      "name": "Upsell & cross-sell",
+      "url": "https://gmv.dev/tasks/upsell-cross-sell",
+      "toolCount": 44,
+      "freeOrFreemiumPct": 47.72727272727273,
+      "medianMonthlyUsd": 29.99,
+      "minMonthlyUsd": 4.99,
+      "representative": {
+        "slug": "rebuy-ai",
+        "name": "Rebuy AI",
+        "url": "https://gmv.dev/tools/rebuy-ai"
+      }
+    },
+    {
+      "slug": "profit-tracking",
+      "name": "Profit tracking",
+      "url": "https://gmv.dev/tasks/profit-tracking",
+      "toolCount": 38,
+      "freeOrFreemiumPct": 68.42105263157895,
+      "medianMonthlyUsd": 29.45,
+      "minMonthlyUsd": 15,
+      "representative": {
+        "slug": "gmv-ecommerce-profit-mcp",
+        "name": "GMV E-Commerce Profit & Growth MCP",
+        "url": "https://gmv.dev/tools/gmv-ecommerce-profit-mcp"
+      }
+    },
+    {
+      "slug": "email-marketing-automation",
+      "name": "Email automation",
+      "url": "https://gmv.dev/tasks/email-marketing-automation",
+      "toolCount": 34,
+      "freeOrFreemiumPct": 55.88235294117647,
+      "medianMonthlyUsd": 20,
+      "minMonthlyUsd": 3,
+      "representative": {
+        "slug": "klaviyo-mcp",
+        "name": "Klaviyo MCP",
+        "url": "https://gmv.dev/tools/klaviyo-mcp"
+      }
+    },
+    {
+      "slug": "find-winning-products",
+      "name": "Product research",
+      "url": "https://gmv.dev/tasks/find-winning-products",
+      "toolCount": 24,
+      "freeOrFreemiumPct": 58.333333333333336,
+      "medianMonthlyUsd": 42.95,
+      "minMonthlyUsd": 19,
+      "representative": {
+        "slug": "gmv-directory-mcp",
+        "name": "GMV Directory MCP",
+        "url": "https://gmv.dev/tools/gmv-directory-mcp"
+      }
+    },
+    {
+      "slug": "build-landing-pages",
+      "name": "Landing pages",
+      "url": "https://gmv.dev/tasks/build-landing-pages",
+      "toolCount": 23,
+      "freeOrFreemiumPct": 78.26086956521739,
+      "medianMonthlyUsd": 29,
+      "minMonthlyUsd": 9,
+      "representative": {
+        "slug": "shopify-dev-mcp",
+        "name": "Shopify Dev MCP",
+        "url": "https://gmv.dev/tools/shopify-dev-mcp"
+      }
+    },
+    {
+      "slug": "marketing-attribution",
+      "name": "Ad attribution",
+      "url": "https://gmv.dev/tasks/marketing-attribution",
+      "toolCount": 23,
+      "freeOrFreemiumPct": 69.56521739130434,
+      "medianMonthlyUsd": 47,
+      "minMonthlyUsd": 14,
+      "representative": {
+        "slug": "meta-google-ads-roas-audit",
+        "name": "Meta, Google & TikTok Ads ROAS Audit",
+        "url": "https://gmv.dev/tools/meta-google-ads-roas-audit"
+      }
+    },
+    {
+      "slug": "show-product-reviews",
+      "name": "Product reviews",
+      "url": "https://gmv.dev/tasks/show-product-reviews",
+      "toolCount": 18,
+      "freeOrFreemiumPct": 72.22222222222221,
+      "medianMonthlyUsd": 15,
+      "minMonthlyUsd": 4.99,
+      "representative": {
+        "slug": "fake-podcast-hook-video",
+        "name": "Fake Podcast Hook Video",
+        "url": "https://gmv.dev/tools/fake-podcast-hook-video"
+      }
+    },
+    {
+      "slug": "get-recommended-by-ai-assistants",
+      "name": "AI assistant visibility",
+      "url": "https://gmv.dev/tasks/get-recommended-by-ai-assistants",
+      "toolCount": 17,
+      "freeOrFreemiumPct": 58.82352941176471,
+      "medianMonthlyUsd": 29,
+      "minMonthlyUsd": 9,
+      "representative": {
+        "slug": "perplexity-merchant-mcp",
+        "name": "Perplexity Merchant MCP",
+        "url": "https://gmv.dev/tools/perplexity-merchant-mcp"
+      }
+    },
+    {
+      "slug": "improve-site-search",
+      "name": "Site search & filtering",
+      "url": "https://gmv.dev/tasks/improve-site-search",
+      "toolCount": 17,
+      "freeOrFreemiumPct": 35.294117647058826,
+      "medianMonthlyUsd": 61,
+      "minMonthlyUsd": 9.99,
+      "representative": {
+        "slug": "google-merchant-mcp",
+        "name": "Google Merchant Center MCP",
+        "url": "https://gmv.dev/tools/google-merchant-mcp"
+      }
+    },
+    {
+      "slug": "amazon-ppc-management",
+      "name": "Amazon PPC management",
+      "url": "https://gmv.dev/tasks/amazon-ppc-management",
+      "toolCount": 16,
+      "freeOrFreemiumPct": 56.25,
+      "medianMonthlyUsd": 39,
+      "minMonthlyUsd": 32.5,
+      "representative": {
+        "slug": "channable",
+        "name": "Channable",
+        "url": "https://gmv.dev/tools/channable"
+      }
+    },
+    {
+      "slug": "creator-affiliate-marketing",
+      "name": "Creator & affiliate",
+      "url": "https://gmv.dev/tasks/creator-affiliate-marketing",
+      "toolCount": 15,
+      "freeOrFreemiumPct": 40,
+      "medianMonthlyUsd": 52.5,
+      "minMonthlyUsd": 6,
+      "representative": {
+        "slug": "tiktok-shop-mcp",
+        "name": "TikTok Shop MCP",
+        "url": "https://gmv.dev/tools/tiktok-shop-mcp"
+      }
+    }
+  ],
+  "freeStarterHighlights": [
+    {
+      "slug": "gmv-ecommerce-profit-mcp",
+      "name": "GMV E-Commerce Profit & Growth MCP",
+      "url": "https://gmv.dev/tools/gmv-ecommerce-profit-mcp",
+      "pricingLabel": "Free · Offline MIT MCP",
+      "primaryTask": {
+        "slug": "profit-tracking",
+        "name": "Profit tracking",
+        "url": "https://gmv.dev/tasks/profit-tracking"
+      }
+    },
+    {
+      "slug": "ai-creator-reaction-hook-video",
+      "name": "AI Creator Reaction Hook Video",
+      "url": "https://gmv.dev/tools/ai-creator-reaction-hook-video",
+      "pricingLabel": "Free · Open Skill",
+      "primaryTask": {
+        "slug": "generate-product-scene-images",
+        "name": "Product scene images",
+        "url": "https://gmv.dev/tasks/generate-product-scene-images"
+      }
+    },
+    {
+      "slug": "photoroom",
+      "name": "Photoroom",
+      "url": "https://gmv.dev/tools/photoroom",
+      "pricingLabel": "Free plan · from $12/mo",
+      "primaryTask": {
+        "slug": "generate-product-scene-images",
+        "name": "Product scene images",
+        "url": "https://gmv.dev/tasks/generate-product-scene-images"
+      }
+    },
+    {
+      "slug": "triple-whale-moby",
+      "name": "Triple Whale Moby",
+      "url": "https://gmv.dev/tools/triple-whale-moby",
+      "pricingLabel": "Free tier · from $149/mo",
+      "primaryTask": {
+        "slug": "profit-tracking",
+        "name": "Profit tracking",
+        "url": "https://gmv.dev/tasks/profit-tracking"
+      }
+    },
+    {
+      "slug": "klaviyo-ai",
+      "name": "Klaviyo AI",
+      "url": "https://gmv.dev/tools/klaviyo-ai",
+      "pricingLabel": "Free plan · from $20/mo",
+      "primaryTask": {
+        "slug": "email-marketing-automation",
+        "name": "Email automation",
+        "url": "https://gmv.dev/tasks/email-marketing-automation"
+      }
+    },
+    {
+      "slug": "everbee",
+      "name": "EverBee",
+      "url": "https://gmv.dev/tools/everbee",
+      "pricingLabel": "Free tier · from $29.99/mo",
+      "primaryTask": {
+        "slug": "marketplace-keyword-research",
+        "name": "Marketplace keywords",
+        "url": "https://gmv.dev/tasks/marketplace-keyword-research"
+      }
+    }
+  ]
+}
